@@ -11,15 +11,13 @@ redirect_from:
 
 Education
 ======
-* **Université Paris Sciences et Lettres, Paris, France** _(Sep 2024 - Aug 2026)_  
+* **Université Paris Sciences et Lettres, Paris, France** _(Sep 2024 - Jul 2026)_  
   - (Joint program involving ENS, ENSCP, ESPCI, and Institut Curie)  
   - [_Master in Chemistry & Life Sciences_](https://www.chimie.ens.fr/formation/parcours-chimie-sdv/) (specialized in theoretical chemistry and modeling)  
-  - First School Year Score: 15.15 / 20.00
-* **Scuola Internazionale Superiore di Studi Avanzati (SISSA), Trieste, Italy** _((Upcoming) Jan 2026 - Aug 2026)_  
+* **Scuola Internazionale Superiore di Studi Avanzati (SISSA), Trieste, Italy** _(Feb 2026 - Jul 2026)_  
   - _Visiting Student_
 * **Northwest University, Xi'an, China** _(Sep 2020 - Jun 2024)_  
   - _Bachelor of Science in Chemistry_  
-  - GPA: 3.25 / 4.00
 
 Research Experience
 ======
