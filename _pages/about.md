@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Hi, I am currently a PhD student with [Prof. David LACOSTE](https://dlacoste22.github.io/) at ESPCI, co-supervised by [Prof. Sylvain BENOIT]([https://dlacoste22.github.io/](https://sites.google.com/site/sylvainbenoit87/) at Université Paris Dauphine, starting from Oct 2026. 
+Hi, I am currently a PhD student with [Prof. David LACOSTE](https://dlacoste22.github.io/) at ESPCI, co-supervised by [Prof. Sylvain BENOIT]([https://dlacoste22.github.io/](https://sites.google.com/site/sylvainbenoit87/)) at Université Paris Dauphine, starting from Oct 2026. 
 
 <span style="font-size: 1.2em;">My research interests mainly evolve around 3 domains: <strong>Statistical Physics</strong>, <strong>Complex Networks</strong>, and <strong>Data-driven Modeling</strong>.</span> 
 
